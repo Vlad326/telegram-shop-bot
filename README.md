@@ -15,29 +15,10 @@ Built with **aiogram 3**, **SQLite**, **APScheduler** and **pydantic**.
 
 ## Demo
 
-<table>
-  <tr>
-    <th align="center">User flow</th>
-    <th align="center">Admin flow</th>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <video src="docs/user.mp4" controls preload="metadata" width="100%"></video>
-      <br/>
-      <a href="docs/user.mp4">Open user flow (MP4)</a>
-    </td>
-    <td align="center" width="50%">
-      <video src="docs/admin.mp4" controls preload="metadata" width="100%"></video>
-      <br/>
-      <a href="docs/admin.mp4">Open admin flow (MP4)</a>
-    </td>
-  </tr>
-</table>
+Recordings of both flows (MP4):
 
-<!-- These are temporary placeholder recordings. Replace docs/user.mp4 and
-docs/admin.mp4 with the real walkthroughs, keeping the same filenames. If GitHub
-does not render the inline players, upload both files through the README editor
-and swap the src URLs. -->
+- ▶ [User flow](docs/user.mp4)
+- ▶ [Admin flow](docs/admin.mp4)
 
 ## Features
 
