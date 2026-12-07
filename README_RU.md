@@ -15,28 +15,10 @@ Telegram-бот для сферы услуг с записью по времен
 
 ## Демо
 
-<table>
-  <tr>
-    <th align="center">Клиент</th>
-    <th align="center">Админ</th>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <video src="docs/user.mp4" controls preload="metadata" width="100%"></video>
-      <br/>
-      <a href="docs/user.mp4">Открыть видео клиента (MP4)</a>
-    </td>
-    <td align="center" width="50%">
-      <video src="docs/admin.mp4" controls preload="metadata" width="100%"></video>
-      <br/>
-      <a href="docs/admin.mp4">Открыть видео админа (MP4)</a>
-    </td>
-  </tr>
-</table>
+Записи обоих сценариев (MP4):
 
-<!-- Это временные видео-заглушки. Замените docs/user.mp4 и docs/admin.mp4
-настоящими записями, сохранив имена файлов. Если GitHub не отрисует плееры,
-загрузите оба файла через редактор README и замените src на полученные ссылки. -->
+- ▶ [Сценарий клиента](docs/user.mp4)
+- ▶ [Сценарий админа](docs/admin.mp4)
 
 ## Возможности
 
