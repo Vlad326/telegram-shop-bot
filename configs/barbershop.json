@@ -1,0 +1,146 @@
+{
+  "shop": {
+    "name": "Chop Chop Barbershop",
+    "tagline": "Men's haircuts and shaves in the city centre",
+    "phone": "+7 (900) 123-45-67",
+    "address": "10 Primernaya St, Moscow",
+    "working_hours": "Daily, 10:00–22:00",
+    "admin_username": "@chopchop_admin"
+  },
+  "texts": {
+    "welcome": "💈 <b>{shop_name}</b>\n\n{tagline}\n\nChoose a section 👇",
+    "services_header": "💈 <b>Services and prices</b>",
+    "about": "✂️ <b>About us</b>\n\n<b>{shop_name}</b> is a barbershop where every cut takes exactly as long as it needs to look sharp. We have been open since 2018 and use professional grooming products only.\n\nAddress: {address}\nOpening hours: {working_hours}",
+    "contacts": "📍 <b>Contacts</b>\n\nAddress: {address}\nOpening hours: {working_hours}\nPhone: {phone}\nTelegram: {admin_username}",
+    "back_button": "⬅️ Back",
+    "cancel_button": "✖️ Cancel",
+    "confirm_button": "✅ Confirm",
+    "decline_button": "❌ Decline",
+    "choose_service": "📅 <b>Booking</b>\n\nChoose a service:",
+    "choose_date": "📅 <b>Booking</b>\n\nService: {service}\nChoose a date:",
+    "choose_time": "🕐 <b>Booking</b>\n\n{service}\n{date}\nChoose a time:",
+    "enter_name": "✍️ What is your name?",
+    "enter_phone": "📱 Enter your phone number, e.g. +7 900 123-45-67",
+    "invalid_name": "The name must be between 2 and 60 characters. Please try again.",
+    "invalid_phone": "That does not look like a phone number. Example: +7 900 123-45-67",
+    "confirm_header": "Please check your booking:\n\n💈 {service} — {price}\n📅 {date} at {time}\n👤 {name}\n📱 {phone}",
+    "booking_requested": "📩 <b>Request sent!</b>\n\n💈 {service}\n📅 {date} at {time}\n📍 {address}\n\nAn administrator will confirm your booking and we will notify you.",
+    "booking_created": "✅ <b>You are booked!</b>\n\n💈 {service}\n📅 {date} at {time}\n📍 {address}\n\nSee you!",
+    "booking_expired": "⌛ Your request for {date} at {time} has expired.\n\nPlease choose another time in the Booking section.",
+    "slot_taken": "That time was just taken. Please choose another one.",
+    "no_slots": "No free slots on this day. Please choose another date.",
+    "no_days": "No free slots in the coming days. Please try again later.",
+    "flow_cancelled": "Booking cancelled. Come back whenever you are ready 💈",
+    "session_expired": "Your booking session has expired. Please start over.",
+    "weekdays": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+    "my_bookings_header": "🗓 <b>My bookings</b>",
+    "booking_line": "📅 {date} at {time} — {service} ({price})\nStatus: {status}",
+    "status_pending": "waiting for confirmation",
+    "status_confirmed": "confirmed",
+    "status_expired": "expired",
+    "no_bookings": "You have no upcoming bookings.",
+    "drop_button": "Cancel",
+    "booking_cancelled": "Booking cancelled.",
+    "booking_not_found": "Booking not found or already processed.",
+    "admin_new_booking": "🆕 <b>New booking</b>\n\n💈 {service} — {price}\n📅 {date} at {time}\n👤 {name}\n📱 {phone}\nTelegram: {username}",
+    "admin_booking_line": "📅 {date} at {time} · {service} — {price}\n👤 {name} · 📱 {phone} · {username}\nStatus: {status}",
+    "admin_today_header": "🗓 <b>Today's bookings</b>",
+    "admin_pending_header": "⏳ <b>Pending requests</b>",
+    "admin_date_header": "🗓 <b>Bookings for {date}</b>",
+    "admin_all_header": "🗓 <b>All upcoming bookings</b>",
+    "admin_bookings_usage": "Usage: /bookings today, /bookings all, /bookings pending or /bookings 12.12",
+    "admin_date_invalid": "Could not parse the date. Example: 12.12 or 2026-12-12.",
+    "admin_no_bookings": "No bookings.",
+    "admin_cancelled": "❌ <b>Customer cancelled a booking</b>\n\n💈 {service}\n📅 {date} at {time}\n👤 {name}",
+    "admin_booking_expired": "⌛ <b>Request expired</b>\n\n💈 {service} — {price}\n📅 {date} at {time}\n👤 {name}\n📱 {phone}\nTelegram: {username}",
+    "admin_auto_confirmed": "✅ Confirmed automatically",
+    "admin_confirmed": "✅ Confirmed",
+    "admin_declined": "❌ Declined",
+    "admin_only": "You do not have permission to do that.",
+    "admin_done": "This booking has already been processed.",
+    "admin_not_found": "Booking not found.",
+    "refresh_button": "🔄 Refresh",
+    "prev_button": "⬅️ Previous",
+    "next_button": "Next ➡️",
+    "user_confirmed": "✅ Your booking is confirmed:\n\n💈 {service}\n📅 {date} at {time}",
+    "user_declined": "❌ Unfortunately, your booking has been declined:\n\n💈 {service}\n📅 {date} at {time}\n\nYou can choose another time.",
+    "user_cancelled_by_admin": "❌ An administrator cancelled your booking:\n\n💈 {service}\n📅 {date} at {time}\n\nYou can choose another time."
+  },
+  "schedule": {
+    "timezone": "Europe/Moscow",
+    "slot_step_minutes": 60,
+    "days_ahead": 14,
+    "min_lead_minutes": 60,
+    "week": {
+      "mon": {"open": "10:00", "close": "22:00"},
+      "tue": {"open": "10:00", "close": "22:00"},
+      "wed": {"open": "10:00", "close": "22:00"},
+      "thu": {"open": "10:00", "close": "22:00"},
+      "fri": {"open": "10:00", "close": "22:00"},
+      "sat": {"open": "10:00", "close": "22:00"}
+    }
+  },
+  "booking": {
+    "auto_confirm": false,
+    "pending_ttl_minutes": null
+  },
+  "services": [
+    {
+      "id": "haircut",
+      "name": "Men's haircut",
+      "price": "1 500 ₽",
+      "duration_minutes": 45,
+      "duration": "45 min"
+    },
+    {
+      "id": "machine",
+      "name": "Clipper cut",
+      "price": "900 ₽",
+      "duration_minutes": 30,
+      "duration": "30 min"
+    },
+    {
+      "id": "beard",
+      "name": "Beard trim",
+      "price": "1 000 ₽",
+      "duration_minutes": 30,
+      "duration": "30 min"
+    },
+    {
+      "id": "shave",
+      "name": "Straight razor shave",
+      "price": "1 700 ₽",
+      "duration_minutes": 50,
+      "duration": "50 min"
+    },
+    {
+      "id": "combo",
+      "name": "Haircut + beard",
+      "price": "2 200 ₽",
+      "duration_minutes": 75,
+      "duration": "1 h 15 min"
+    }
+  ],
+  "menu": [
+    {
+      "action": "services",
+      "label": "💈 Services & prices"
+    },
+    {
+      "action": "booking",
+      "label": "📅 Book now"
+    },
+    {
+      "action": "my_bookings",
+      "label": "🗓 My bookings"
+    },
+    {
+      "action": "about",
+      "label": "✂️ About us"
+    },
+    {
+      "action": "contacts",
+      "label": "📍 Contacts"
+    }
+  ]
+}

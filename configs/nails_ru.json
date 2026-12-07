@@ -1,0 +1,146 @@
+{
+  "shop": {
+    "name": "Bloom Nail Studio",
+    "tagline": "Маникюр, педикюр и уход за бровями в спокойной студии",
+    "phone": "+49 30 1234 5678",
+    "address": "Берлин, Роузвуд-авеню, 24",
+    "working_hours": "Вт–Вс, 09:00–20:00",
+    "admin_username": "@bloom_studio"
+  },
+  "texts": {
+    "welcome": "💅 <b>{shop_name}</b>\n\n{tagline}\n\nВыберите нужный раздел 👇",
+    "services_header": "💅 <b>Услуги и цены</b>",
+    "about": "✨ <b>О нас</b>\n\n<b>{shop_name}</b> — небольшая студия, где главное — аккуратный уход за ногтями и спокойная атмосфера. Работаем на премиальной косметике и оставляем достаточно времени на каждый визит.\n\nАдрес: {address}\nЧасы работы: {working_hours}",
+    "contacts": "📍 <b>Контакты</b>\n\nАдрес: {address}\nЧасы работы: {working_hours}\nТелефон: {phone}\nTelegram: {admin_username}",
+    "back_button": "⬅️ Назад",
+    "cancel_button": "✖️ Отмена",
+    "confirm_button": "✅ Подтвердить",
+    "decline_button": "❌ Отклонить",
+    "choose_service": "📅 <b>Запись</b>\n\nВыберите услугу:",
+    "choose_date": "📅 <b>Запись</b>\n\nУслуга: {service}\nВыберите дату:",
+    "choose_time": "🕐 <b>Запись</b>\n\n{service}\n{date}\nВыберите время:",
+    "enter_name": "✍️ Как вас зовут?",
+    "enter_phone": "📱 Введите номер телефона в формате +49 30 1234 5678",
+    "invalid_name": "Имя должно быть от 2 до 60 символов. Попробуйте ещё раз.",
+    "invalid_phone": "Не похоже на номер телефона. Пример: +49 30 1234 5678",
+    "confirm_header": "Проверьте данные записи:\n\n💅 {service} — {price}\n📅 {date} в {time}\n👤 {name}\n📱 {phone}",
+    "booking_requested": "📩 <b>Заявка отправлена!</b>\n\n💅 {service}\n📅 {date} в {time}\n📍 {address}\n\nАдминистратор подтвердит запись — мы пришлём уведомление.",
+    "booking_created": "✅ <b>Вы записаны!</b>\n\n💅 {service}\n📅 {date} в {time}\n📍 {address}\n\nЖдём вас в студии!",
+    "booking_expired": "⌛ Заявка на {date} в {time} истекла.\n\nВыберите другое время в разделе «Записаться».",
+    "slot_taken": "Это время только что заняли. Выберите другое.",
+    "no_slots": "На этот день свободных окон нет. Выберите другую дату.",
+    "no_days": "На ближайшие дни свободных окон нет. Попробуйте позже.",
+    "flow_cancelled": "Запись отменена. Будем рады видеть вас снова 💅",
+    "session_expired": "Время сессии истекло. Начните запись заново.",
+    "weekdays": ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Вс"],
+    "my_bookings_header": "🗓 <b>Мои записи</b>",
+    "booking_line": "📅 {date} в {time} — {service} ({price})\nСтатус: {status}",
+    "status_pending": "ожидает подтверждения",
+    "status_confirmed": "подтверждена",
+    "status_expired": "истекла",
+    "no_bookings": "У вас пока нет предстоящих записей.",
+    "drop_button": "Отменить",
+    "booking_cancelled": "Запись отменена.",
+    "booking_not_found": "Запись не найдена или уже обработана.",
+    "admin_new_booking": "🆕 <b>Новая запись</b>\n\n💅 {service} — {price}\n📅 {date} в {time}\n👤 {name}\n📱 {phone}\nTelegram: {username}",
+    "admin_booking_line": "📅 {date} в {time} · {service} — {price}\n👤 {name} · 📱 {phone} · {username}\nСтатус: {status}",
+    "admin_today_header": "🗓 <b>Записи на сегодня</b>",
+    "admin_pending_header": "⏳ <b>Неподтверждённые заявки</b>",
+    "admin_date_header": "🗓 <b>Записи на {date}</b>",
+    "admin_all_header": "🗓 <b>Все предстоящие записи</b>",
+    "admin_bookings_usage": "Формат: /bookings today, /bookings all, /bookings pending или /bookings 12.12",
+    "admin_date_invalid": "Не удалось разобрать дату. Пример: 12.12 или 2026-12-12.",
+    "admin_no_bookings": "Записей нет.",
+    "admin_cancelled": "❌ <b>Клиент отменил запись</b>\n\n💅 {service}\n📅 {date} в {time}\n👤 {name}",
+    "admin_booking_expired": "⌛ <b>Заявка истекла</b>\n\n💅 {service} — {price}\n📅 {date} в {time}\n👤 {name}\n📱 {phone}\nTelegram: {username}",
+    "admin_auto_confirmed": "✅ Подтверждено автоматически",
+    "admin_confirmed": "✅ Подтверждено",
+    "admin_declined": "❌ Отклонено",
+    "admin_only": "Недостаточно прав.",
+    "admin_done": "Запись уже обработана.",
+    "admin_not_found": "Запись не найдена.",
+    "refresh_button": "🔄 Обновить",
+    "prev_button": "⬅️ Назад",
+    "next_button": "Вперёд ➡️",
+    "user_confirmed": "✅ Ваша запись подтверждена:\n\n💅 {service}\n📅 {date} в {time}",
+    "user_declined": "❌ К сожалению, запись отклонена:\n\n💅 {service}\n📅 {date} в {time}\n\nВы можете выбрать другое время.",
+    "user_cancelled_by_admin": "❌ Администратор отменил вашу запись:\n\n💅 {service}\n📅 {date} в {time}\n\nВы можете выбрать другое время."
+  },
+  "schedule": {
+    "timezone": "Europe/Berlin",
+    "slot_step_minutes": 30,
+    "days_ahead": 21,
+    "min_lead_minutes": 120,
+    "week": {
+      "tue": {"open": "09:00", "close": "20:00"},
+      "wed": {"open": "09:00", "close": "20:00"},
+      "thu": {"open": "09:00", "close": "20:00"},
+      "fri": {"open": "09:00", "close": "20:00"},
+      "sat": {"open": "09:00", "close": "20:00"},
+      "sun": {"open": "09:00", "close": "20:00"}
+    }
+  },
+  "booking": {
+    "auto_confirm": true,
+    "pending_ttl_minutes": null
+  },
+  "services": [
+    {
+      "id": "classic-manicure",
+      "name": "Классический маникюр",
+      "price": "35 €",
+      "duration_minutes": 45,
+      "duration": "45 мин"
+    },
+    {
+      "id": "gel-manicure",
+      "name": "Маникюр с гель-лаком",
+      "price": "50 €",
+      "duration_minutes": 60,
+      "duration": "1 ч"
+    },
+    {
+      "id": "spa-pedicure",
+      "name": "Спа-педикюр",
+      "price": "60 €",
+      "duration_minutes": 75,
+      "duration": "1 ч 15 мин"
+    },
+    {
+      "id": "brow-shaping",
+      "name": "Коррекция бровей",
+      "price": "25 €",
+      "duration_minutes": 30,
+      "duration": "30 мин"
+    },
+    {
+      "id": "lash-lift",
+      "name": "Ламинирование ресниц",
+      "price": "45 €",
+      "duration_minutes": 60,
+      "duration": "1 ч"
+    }
+  ],
+  "menu": [
+    {
+      "action": "services",
+      "label": "💅 Услуги и цены"
+    },
+    {
+      "action": "booking",
+      "label": "📅 Записаться"
+    },
+    {
+      "action": "my_bookings",
+      "label": "🗓 Мои записи"
+    },
+    {
+      "action": "about",
+      "label": "✨ О нас"
+    },
+    {
+      "action": "contacts",
+      "label": "📍 Контакты"
+    }
+  ]
+}
