@@ -1,0 +1,46 @@
+# Tooling configuration for the project.
+#
+# The bot is run as ``python -m core.bot`` and is not an installable package,
+# so this file intentionally has no ``[project]`` table. Runtime dependencies
+# live in ``requirements.txt``, development ones in ``requirements-dev.txt``.
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+extend-exclude = ["data", ".venv", "backup-v1"]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "UP", "B", "SIM", "RUF"]
+# Deliberate style choices: the core keeps ``typing.AbstractSet``,
+# ``datetime.timezone.utc`` and quoted forward references.
+ignore = ["UP017", "UP035", "UP037"]
+# RUF001-RUF003 flag Cyrillic look-alike characters. They are intentional in
+# the Russian configs, but ruff only scans Python sources, so the rules stay on.
+
+[tool.ruff.lint.isort]
+known-first-party = ["core"]
+
+[tool.ruff.format]
+quote-style = "double"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+addopts = "-ra --strict-markers --strict-config"
+filterwarnings = ["error"]
+
+[tool.coverage.run]
+branch = true
+source = ["core"]
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+fail_under = 70
+exclude_lines = [
+    "if __name__ == .__main__.:",
+    "if TYPE_CHECKING:",
+    "raise NotImplementedError",
+]

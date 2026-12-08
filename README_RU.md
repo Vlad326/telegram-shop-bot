@@ -5,6 +5,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![aiogram 3](https://img.shields.io/badge/aiogram-3.x-2CA5E0)](https://docs.aiogram.dev/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![CI](https://github.com/Vlad326/telegram-shop-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Vlad326/telegram-shop-bot/actions/workflows/ci.yml)
 
 Telegram-бот для сферы услуг с записью по времени: расписание, подтверждение
 администратора и личный кабинет клиента. Конфигурируется через JSON. В репозитории
@@ -83,8 +84,11 @@ core/
   booking/          домен: модели, репозиторий, слоты, сервис, FSM, задачи
 configs/            четыре примера конфигов (два бизнеса, EN/RU)
 data/bookings.db    база SQLite (создаётся при первом запуске)
-.env                BOT_TOKEN, ADMIN_IDS и CONFIG_PATH
+tests/              набор тестов pytest: юниты, репозиторий, хендлеры, вью
+pyproject.toml      конфигурация ruff и pytest
 requirements.txt    зависимости Python
+requirements-dev.txt  зависимости для тестов и линтера
+.env                BOT_TOKEN, ADMIN_IDS и CONFIG_PATH
 LICENSE             лицензия MIT
 ```
 
@@ -217,9 +221,25 @@ CONFIG_PATH=configs/nails.json
   записи живут в памяти FSM aiogram, поэтому рестарт теряет черновик;
   подтверждённые записи сохраняются в SQLite.
 
+## Разработка
+
+Установите зависимости для разработки (они включают и рабочие):
+
+```bash
+pip install -r requirements-dev.txt
+ruff check .
+pytest
+pytest --cov=core --cov-report=term-missing
+```
+
+Тесты идут офлайн за несколько секунд: не нужны токен Telegram, сеть или общая
+база данных. Используются временный файл SQLite, управляемые часы и простые
+заглушки Telegram-объектов, а все конфиги из `configs/` валидируются при каждом
+запуске. CI повторяет те же команды на Python 3.11, 3.12 и 3.13 для каждого пуша
+и pull request.
+
 ## Планы
 
-- Тесты на `pytest` и GitHub Actions
 - Dockerfile и `docker-compose.yml` для запуска одной командой
 - Напоминания о визите
 

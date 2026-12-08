@@ -5,6 +5,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![aiogram 3](https://img.shields.io/badge/aiogram-3.x-2CA5E0)](https://docs.aiogram.dev/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![CI](https://github.com/Vlad326/telegram-shop-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/Vlad326/telegram-shop-bot/actions/workflows/ci.yml)
 
 A config-driven Telegram bot for appointment-based service businesses: booking,
 schedules, admin approval and a customer's own bookings. The bundled
@@ -82,8 +83,11 @@ core/
   booking/          domain: models, repository, slots, service, FSM, jobs
 configs/            four example configs (two businesses, EN/RU)
 data/bookings.db    SQLite database (created on first run)
-.env                BOT_TOKEN, ADMIN_IDS and CONFIG_PATH
+tests/              pytest suite: unit, repository, handlers, views
+pyproject.toml      ruff and pytest configuration
 requirements.txt    Python dependencies
+requirements-dev.txt  test and lint dependencies
+.env                BOT_TOKEN, ADMIN_IDS and CONFIG_PATH
 LICENSE             MIT license
 ```
 
@@ -214,9 +218,25 @@ another config.
 - **Safe output.** User input is HTML-escaped. Booking drafts live in aiogram's
   in-memory FSM, so a restart loses the draft; confirmed bookings are persisted.
 
+## Development
+
+Install the development dependencies (they include the runtime ones):
+
+```bash
+pip install -r requirements-dev.txt
+ruff check .
+pytest
+pytest --cov=core --cov-report=term-missing
+```
+
+The suite runs offline in a few seconds: no Telegram token, network access or
+shared database is needed. Tests use a temporary SQLite file, a controllable
+clock and small Telegram stand-ins, while the bundled configs are validated on
+every run. CI repeats the same commands on Python 3.11, 3.12 and 3.13 for every
+push and pull request.
+
 ## Roadmap
 
-- Test suite with `pytest` and GitHub Actions
 - Dockerfile and `docker-compose.yml` for one-command deployment
 - Appointment reminders
 
